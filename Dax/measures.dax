@@ -1,0 +1,13 @@
+// Core measures used across all 3 pages of the dashboard
+
+Total Sales = SUM(superstore[Sales])
+
+Total Profit = SUM(superstore[Profit])
+
+Total Quantity = SUM(superstore[Quantity])
+
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+
+Average Discount = AVERAGE(superstore[Discount])
+
+Total Orders = COUNTROWS(superstore)
